@@ -279,3 +279,4 @@ Put the server into an isolated network if you can, e.g. the FRITZ!Box
 ## License
 
 ISC, see `LICENSE`.
+
