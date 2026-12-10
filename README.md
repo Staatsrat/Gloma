@@ -1,5 +1,6 @@
 # gloma
-
+![openbsd](https://upload.wikimedia.org/wikipedia/en/8/83/OpenBSD_Logo_-_Cartoon_Puffy_with_textual_logo_below.svg) powerd by openBSD
+---
 A minimal terminal chat for OpenBSD, reachable only over SSH and Tor.
 Every login lands directly in the chat. There is no shell.
 
